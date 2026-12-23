@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@mdview/shared": ["../../packages/shared/src"],
+      "@mdview/i18n": ["../../packages/i18n/src"],
+      "@mdview/markdown": ["../../packages/markdown/src"],
+      "@mdview/editor-core": ["../../packages/editor-core/src"]
+    }
+  },
+  "include": ["src"]
+}

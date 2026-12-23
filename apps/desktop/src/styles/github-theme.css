@@ -1,0 +1,190 @@
+/* Writing area — inspired by Typora GitHub theme, independently authored */
+
+.md-write {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 30px 30px 100px;
+  min-height: calc(100% - 20px);
+  outline: none;
+  word-wrap: break-word;
+  cursor: text;
+}
+
+@media (min-width: 1400px) {
+  .md-write {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1800px) {
+  .md-write {
+    max-width: 1200px;
+  }
+}
+
+.md-write > *:first-child {
+  margin-top: 0;
+}
+
+.md-write p {
+  margin: 0.8em 0;
+  line-height: inherit;
+}
+
+.md-write h1,
+.md-write h2,
+.md-write h3,
+.md-write h4,
+.md-write h5,
+.md-write h6 {
+  margin-top: 1.2em;
+  margin-bottom: 0.6em;
+  font-weight: 700;
+  line-height: 1.35;
+  page-break-after: avoid;
+}
+
+.md-write h1 {
+  font-size: 2em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #eee;
+}
+.md-write h2 {
+  font-size: 1.5em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #eee;
+}
+.md-write h3 {
+  font-size: 1.25em;
+}
+.md-write h4 {
+  font-size: 1.1em;
+}
+.md-write h5,
+.md-write h6 {
+  font-size: 1em;
+  color: #555;
+}
+
+.md-write a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+.md-write a:hover {
+  text-decoration: underline;
+}
+
+.md-write strong {
+  font-weight: 700;
+}
+.md-write em {
+  font-style: italic;
+}
+.md-write s,
+.md-write del {
+  text-decoration: line-through;
+}
+
+.md-write code {
+  font-family: var(--monospace);
+  font-size: 0.9em;
+  background: #f3f4f5;
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+}
+
+.md-write pre {
+  margin: 1em 0;
+  padding: 0.8em 1em;
+  background: #f8f8f8;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-size: 0.9em;
+}
+
+.md-write pre code {
+  background: transparent;
+  padding: 0;
+  font-size: inherit;
+  border-radius: 0;
+}
+
+.md-write blockquote {
+  margin: 1em 0;
+  padding: 0 1em;
+  color: #777;
+  border-left: 4px solid #ddd;
+}
+
+.md-write ul,
+.md-write ol {
+  margin: 0.6em 0;
+  padding-left: 2em;
+}
+
+.md-write li {
+  margin: 0.25em 0;
+}
+
+.md-write li p {
+  margin: 0.25em 0;
+}
+
+.md-write hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 2em 0;
+}
+
+.md-write img {
+  max-width: 100%;
+}
+
+.md-write table {
+  border-collapse: collapse;
+  margin: 1em 0;
+  width: 100%;
+  overflow: auto;
+}
+
+.md-write th,
+.md-write td {
+  border: 1px solid #ddd;
+  padding: 6px 13px;
+}
+
+.md-write th {
+  background: #f6f8fa;
+  font-weight: 600;
+}
+
+.md-write ul[data-type="taskList"] {
+  list-style: none;
+  padding-left: 0.4em;
+}
+
+.md-write ul[data-type="taskList"] li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5em;
+}
+
+.md-write ul[data-type="taskList"] li > label {
+  margin-top: 0.3em;
+}
+
+.md-write ul[data-type="taskList"] li > div {
+  flex: 1;
+}
+
+.md-write p.is-editor-empty:first-child::before {
+  color: #adb5bd;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+.ProseMirror-focused {
+  outline: none;
+}

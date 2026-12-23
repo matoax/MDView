@@ -1,0 +1,31 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+Thumbs.db
+
+# Local docs / reference screenshots (not published)
+/docs/
+/Typora截图/
+
+# Rust / Tauri
+**/src-tauri/target
+**/src-tauri/gen
+**/src-tauri/WixTools
+
+# Logs & IDE
+*.log
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# Test / coverage
+coverage
+playwright-report
+test-results
+
+# Env
+.env
+.env.*
+!.env.example
